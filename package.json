@@ -1,0 +1,53 @@
+{
+  "name": "world-bank-macro-indicators-mcp",
+  "version": "1.0.0",
+  "description": "Live World Bank macroeconomic, finance, and ESG indicators (GDP, CPI inflation, unemployment, government debt, CO2 emissions) across 200+ economies. Hosted keyless MCP server.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/world-bank-macro-indicators-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/world-bank-macro-indicators-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/",
+  "bin": {
+    "world-bank-macro-indicators-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test",
+    "start": "node dist/stdio.js",
+    "deploy": "npx wrangler@4 deploy",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "world-bank",
+    "macroeconomics",
+    "finance",
+    "esg",
+    "gdp",
+    "inflation",
+    "cloudflare-workers"
+  ]
+}
