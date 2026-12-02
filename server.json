@@ -3,12 +3,12 @@
   "name": "io.github.theluckystrike/world-bank-macro-indicators-mcp",
   "title": "World Bank Macro, Finance & ESG Indicators MCP",
   "description": "Live World Bank GDP, CPI inflation, debt, unemployment, and ESG data across 200+ economies.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/world-bank-macro-indicators-mcp",
     "source": "github"
   },
-  "websiteUrl": "https://www.mcpstamp.com/free-servers/",
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/world-bank-macro-indicators-mcp/",
   "remotes": [
     {
       "type": "streamable-http",
